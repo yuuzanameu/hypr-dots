@@ -23,3 +23,11 @@ hl.bind("SUPER + K", hl.dsp.layout("togglesplit"))
 hl.bind("SUPER + D", hl.dsp.global("quickshell:mediaControlsToggle"))
 
 hl.bind("SUPER + SPACE", hl.dsp.exec_cmd("qs ipc -c zoomer call zoomMode enter"))
+
+-- 6. Trackpad Gestures Configuration
+hl.gesture({
+	fingers = 3,
+	direction = "down",
+	mods = "ALT",
+	action = "close",
+})
