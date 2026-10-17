@@ -16,7 +16,11 @@ for i = 1, 10 do
 	hl.bind("SUPER + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
 end
 
-hl.bind("SUPER + M", hl.dsp.window.fullscreen({ action = "toggle" }))
+hl.bind(
+	"SUPER + M",
+	hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" }),
+	{ description = "Window: Maximize" }
+)
 
 hl.bind("SUPER + K", hl.dsp.layout("togglesplit"))
 
